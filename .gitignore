@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local runtime and private demo data
+/tmp/
+/data/maintenance_mcp.sqlite3*
+/data/indices/
+/data/processed/
+/data/qdrant_db/
+/data/manuals.rar
+/.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+/local-secrets/
+
+# Node / Web frontend build artifacts
+node_modules/
+/web/dist/
+/web/tsconfig.tsbuildinfo
+
+# Large model weights and local archives (>100 MB / generated)
+*.gguf
+/maintidoc.rar
+/maintidoc_molab_input.zip
+/molab_upload_parts/
+
+# Stray empty local files
+/docker
+/uv
+
+# WhatsApp bridge runtime session data
+auth_info_baileys/
+.wwebjs_auth/
+.wwebjs_cache/

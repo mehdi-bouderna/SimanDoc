@@ -1,0 +1,208 @@
+[
+  {
+    "id": "text-pow-01",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Comment le manuel de l’APC Smart-UPS SMTL décrit-il les décharges qui raccourcissent la durée de vie de la batterie, en termes de fréquence et de durée ?",
+    "evidence_id": "APC_Smart_UPS_p005_text",
+    "quote": "La longévité de la batterie dépend de facteurs environnementaux. Elle est raccourcie en cas de températures ambiantes élevées, de mauvaise alimentation secteur et de décharges fréquentes de courte durée.",
+    "reference_answer": "Des décharges fréquentes de courte durée.",
+    "facts": [
+      ["fréquent", "fréquente", "fréquentes", "répété", "répétées", "rapproché", "rapprochées", "à répétition", "répétitif", "répétitive", "répétitives"],
+      ["courte durée", "durée courte", "décharges courtes", "décharges sont courtes", "courtes décharges", "brève", "brèves", "bref", "brièveté"]
+    ]
+  },
+  {
+    "id": "text-pow-02",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle est l’altitude maximale de fonctionnement, en mètres, de l’APC Smart-UPS SMTL 2200/3000 ?",
+    "evidence_id": "APC_Smart_UPS_p008_text",
+    "quote": "Altitude En fonctionnement 10 000 ft (3 048 m) maximale En stockage 25 000 ft (7 620 m)",
+    "reference_answer": "3 048 m.",
+    "facts": [["3 048 m", "3048 m", "3 048 m", "3 048 m", "3048m"]]
+  },
+  {
+    "id": "text-pow-03",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle référence de carte de gestion réseau (NMC) figure dans la légende du panneau arrière de l’APC Smart-UPS SMTL ?",
+    "evidence_id": "APC_Smart_UPS_p011_text",
+    "quote": "Carte de gestion du réseau AP9641 (NMC).",
+    "reference_answer": "AP9641.",
+    "facts": [["AP9641", "AP 9641", "AP-9641"]]
+  },
+  {
+    "id": "text-pow-04",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Pour le Smart-UPS d’APC, sur quels deux sujets le portail EcoStruxure IT SmartConnect peut-il envoyer des notifications automatiques ?",
+    "evidence_id": "APC_Smart_UPS_p014_text",
+    "quote": "Le portail Internet vous permet de visualiser à distance l'état de votre onduleur UPS, de recevoir des notifications automatiques sur les événements de l'onduleur et les mises à jour du micrologiciel.",
+    "reference_answer": "Les événements de l’onduleur et les mises à jour du micrologiciel.",
+    "facts": [
+      ["événement", "évènement", "événements", "évènements"],
+      ["mise à jour du micrologiciel", "mises à jour du micrologiciel", "mise à jour du firmware", "mises à jour du firmware", "mise à jour de firmware", "mises à jour de firmware", "mise à jour de son micrologiciel", "mises à jour de son micrologiciel", "mise à jour de son firmware", "mises à jour de son firmware"]
+    ]
+  },
+  {
+    "id": "text-pow-05",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Lors de la première mise sous tension d’un APC Smart-UPS SMTL, après combien de temps d’inactivité l’assistant de configuration disparaît-il de l’écran ?",
+    "evidence_id": "APC_Smart_UPS_p016_text",
+    "quote": "Lorsque les paramètres de démarrage ne sont pas utilisés pendant 2 minutes, l'assistant de configuration disparaît de l'écran.",
+    "reference_answer": "Deux minutes d’inactivité.",
+    "facts": [["2 minutes", "deux minutes", "2 min", "deux min", "2min", "120 secondes", "120 s", "120s", "cent vingt secondes"]]
+  },
+  {
+    "id": "text-pow-06",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle architecture de système d’exploitation le manuel du Smart-UPS SMTL d’APC exige-t-il pour installer PowerChute Serial Shutdown ?",
+    "evidence_id": "APC_Smart_UPS_p017_text",
+    "quote": "En cas de panne de courant prolongée, PowerChute Serial Shutdown offre une fonction d'arrêt progressif. REMARQUE: PowerChute est une application uniquement en 64 bits et ne peut pas être installée sur un système d'exploitation de 32 bits.",
+    "reference_answer": "Un système d’exploitation 64 bits.",
+    "facts": [["64 bits", "64 bit", "64-bit", "64bits", "64 bits", "x64"]]
+  },
+  {
+    "id": "text-pow-07",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle est la source d’alimentation de la sortie du Smart-UPS SMTL d’APC quand le voyant « Online » est allumé en vert ?",
+    "evidence_id": "APC_Smart_UPS_p018_text",
+    "quote": "L'indicateur Online s'allume en vert lorsque la sortie de l'onduleur (UPS) est allumée et fonctionne sur le courant alternatif (AC).",
+    "reference_answer": "Le secteur, en courant alternatif.",
+    "facts": [["secteur", "courant alternatif", "alimentation AC", "alimentation CA", "réseau électrique"]]
+  },
+  {
+    "id": "text-pow-08",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Sur l’APC Smart-UPS SMTL, quel état du groupe de sorties principales est indispensable au démarrage du groupe de sorties contrôlées ?",
+    "evidence_id": "APC_Smart_UPS_p024_text",
+    "quote": "Le groupe de sorties principales doit être mis sous tension pour que le groupe de sorties contrôlées se mette sous tension.",
+    "reference_answer": "Le groupe de sorties principales doit être sous tension.",
+    "facts": [["sous tension", "alimenté", "allumé", "en marche"]]
+  },
+  {
+    "id": "text-pow-09",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Sur un APC Smart-UPS SMTL, l’icône de remplacement de la batterie s’allume et un signal sonore retentit pendant une minute toutes les cinq heures. Quelle cause le tableau de dépannage associe-t-il à cette combinaison ?",
+    "evidence_id": "APC_Smart_UPS_p030_text",
+    "quote": "L'icône Remplacer la batterie s'allume et l'onduleur (UPS) émet un bip pendant une minute toutes les cinq heures. La charge de la batterie est faible.",
+    "reference_answer": "La charge de la batterie est faible.",
+    "facts": [["charge de la batterie est faible", "faible charge", "charge faible", "charge insuffisante", "charge est faible", "faible niveau de charge", "niveau de charge bas", "niveau de charge est bas", "niveau de charge faible", "peu chargée", "faiblement chargée", "batterie faible", "batterie est faible"]]
+  },
+  {
+    "id": "text-pow-10",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Dans le contexte d’une réparation sous garantie du Smart-UPS SMTL d’APC, à quoi correspond le numéro RMA indiqué dans le manuel ?",
+    "evidence_id": "APC_Smart_UPS_p031_text",
+    "quote": "Pour obtenir une réparation sous garantie, il est nécessaire d’obtenir un numéro RMA (retour de produits défectueux) auprès de l’assistance clients.",
+    "reference_answer": "Au numéro de retour des produits défectueux.",
+    "facts": [["numéro de retour", "autorisation de retour", "retour des produits défectueux", "retour de produits défectueux", "retour d’un produit défectueux", "retour d'un produit défectueux", "renvoi d’un produit défectueux", "renvoi d'un produit défectueux"]]
+  },
+  {
+    "id": "text-pow-11",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Dans l’architecture du SINAMICS G120, quel constituant commande et surveille à la fois le module de puissance et le moteur raccordé ?",
+    "evidence_id": "SINAMICS_G120_CU240_p015_text",
+    "quote": "La Control Unit commande et surveille le Power Module ainsi que le moteur raccordé.",
+    "reference_answer": "La Control Unit (CU), ou unité de commande.",
+    "facts": [["Control Unit", "unité de commande", "unité de contrôle", "la CU", "CU240"]]
+  },
+  {
+    "id": "text-pow-12",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quel degré de protection le manuel du SINAMICS G120 associe-t-il à la possibilité d’installer le variateur à l’extérieur d’une armoire électrique ?",
+    "evidence_id": "SINAMICS_G120_CU240_p039_text",
+    "quote": "Les variateurs avec le degré de protection IP20 doivent être installés et exploités dans une armoire fermée. Les variateurs avec le degré de protection IP55 peuvent également être installés à l'extérieur d'une armoire électrique.",
+    "reference_answer": "IP55.",
+    "facts": [["IP55", "IP 55", "IP-55", "IP 55"]]
+  },
+  {
+    "id": "text-pow-13",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelles sont les deux finalités de la fonction Trace de STARTER pour le SINAMICS G120 ?",
+    "evidence_id": "SINAMICS_G120_CU240_p080_text",
+    "quote": "La fonction Trace sert à diagnostiquer le variateur et à optimiser le comportement de l'entraînement.",
+    "reference_answer": "Diagnostiquer le variateur et optimiser le comportement de l’entraînement.",
+    "facts": [["diagnostiquer", "diagnostic"], ["optimiser", "optimisation"]]
+  },
+  {
+    "id": "text-pow-14",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle est la plage de courant de la sortie analogique AO 0 dans le réglage usine du SINAMICS G120 ?",
+    "evidence_id": "SINAMICS_G120_CU240_p092_text",
+    "quote": "AO 0 Sortie de courant (réglage usine) 0 mA … +20 mA p0776[0] = 0",
+    "reference_answer": "De 0 à 20 mA.",
+    "facts": [["0 à 20 mA", "0 à +20 mA", "0-20 mA", "0–20 mA", "0 - 20 mA", "0-20mA", "0–20mA", "0…20 mA", "0 ... 20 mA", "0 mA … +20 mA", "0 mA à 20 mA", "0 mA à +20 mA", "0 mA et 20 mA", "0 à 20 milliampères"]]
+  },
+  {
+    "id": "text-pow-15",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelles deux conditions la documentation indique-t-elle pour la redondance de support MRPD sur le SINAMICS G120 avec PROFINET ?",
+    "evidence_id": "SINAMICS_G120_CU240_p096_text",
+    "quote": "MRPD redondance de support, sans délai de commutation Condition : IRT et topologie en anneau dans la commande",
+    "reference_answer": "L’IRT et une topologie en anneau dans la commande.",
+    "facts": [["IRT"], ["anneau", "topologie annulaire"]]
+  },
+  {
+    "id": "text-pow-16",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quel paramètre indexé du SINAMICS G120 contient la partie en jours de la durée de fonctionnement du système ?",
+    "evidence_id": "SINAMICS_G120_CU240_p186_text",
+    "quote": "La durée de fonctionnement du système se compose de r2114[0] (millisecondes) et r2114[1] (jours) : Durée de fonctionnement du système = r2114[1] × jours + r2114[0] × millisecondes",
+    "reference_answer": "r2114[1].",
+    "facts": [["r2114[1]", "r2114 [1]", "r2114(1)", "r2114 (1)", "r2114, indice 1", "r2114 indice 1", "indice 1 de r2114", "r2114, index 1", "index 1 de r2114"]]
+  },
+  {
+    "id": "text-pow-17",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Dans la documentation du SINAMICS G120, à quel cas d’usage correspond la « mise en service de série » ?",
+    "evidence_id": "SINAMICS_G120_CU240_p249_text",
+    "quote": "Une mise en service en série est la mise en service de plusieurs entraînements identiques.",
+    "reference_answer": "À la mise en service de plusieurs entraînements identiques.",
+    "facts": [["entraînements identiques", "entraînements du même type", "entraînements de même type", "variateurs identiques", "variateurs du même type"]]
+  },
+  {
+    "id": "text-pow-18",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Après le remplacement de la Control Unit d’un SINAMICS G120, quelle conséquence le manuel prévoit-il si aucun réglage n’a été sauvegardé ?",
+    "evidence_id": "SINAMICS_G120_CU240_p273_text",
+    "quote": "Faute de sauvegarde des données, vous serez obligé de réexécuter entièrement la mise en service de l'entraînement après un remplacement de la Control Unit.",
+    "reference_answer": "Il faut refaire intégralement la mise en service de l’entraînement.",
+    "facts": [["refaire intégralement la mise en service", "refaire entièrement la mise en service", "refaire toute la mise en service", "refaire la mise en service", "réexécuter entièrement la mise en service", "réexécuter la mise en service", "recommencer la mise en service", "mise en service complète", "mise en service intégrale", "mise en service depuis le début", "mise en service de zéro"]]
+  },
+  {
+    "id": "text-pow-19",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quel composant est mis en cause lorsque les voyants RDY et BF d’un SINAMICS G120 clignotent tous deux rapidement en rouge ?",
+    "evidence_id": "SINAMICS_G120_CU240_p279_text",
+    "quote": "Tableau 11- 1 Diagnostic du variateur LED Signification RDY BF VERTE - allumée --- Il n'y a actuellement pas de défaut VERTE - lente --- Mise en service ou rétablissement du réglage usine ROUGE - rapide --- Présence d'un défaut ROUGE - rapide ROUGE - rapide Carte mémoire erronée",
+    "reference_answer": "La carte mémoire.",
+    "facts": [["carte mémoire", "carte memoire", "carte SD", "carte MMC"]]
+  },
+  {
+    "id": "text-pow-20",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Pour la Control Unit CU240E-2 du SINAMICS G120, quelle fréquence maximale est spécifiée pour l’entrée d’impulsion DI 3 ?",
+    "evidence_id": "SINAMICS_G120_CU240_p299_text",
+    "quote": "Entrée d'impulsion 1 (DI 3) fréquence maximale 32 kHz",
+    "reference_answer": "32 kHz.",
+    "facts": [["32 kHz", "32kHz", "32 kilohertz", "32000 Hz", "32 000 Hz", "32 000 Hz", "32 000 Hz"]]
+  }
+]

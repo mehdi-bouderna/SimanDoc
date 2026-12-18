@@ -1,0 +1,101 @@
+# Setup A — One-command local Docker stack:
+#   docker compose -f compose.yaml -f compose.local.yaml up -d
+#
+# Starts Streamlit (maintidoc), Telegram (@SimanDocBot), WhatsApp (whatsapp-bot),
+# and the local WhatsApp Web QR bridge (http://localhost:8002) while reusing host Ollama & caches.
+services:
+  ollama:
+    profiles: ["disabled"]
+
+  maintidoc:
+    depends_on: !reset []
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+      LLAMA_INDEX_CACHE_DIR: /state/llama_index
+    volumes:
+      - maintidoc-state:/state
+      - ${MAINTIDOC_HF_CACHE:-~/.cache/huggingface}:/state/huggingface
+      - ${MAINTIDOC_LLAMA_INDEX_CACHE:-${LOCALAPPDATA}/llama_index/llama_index/Cache}:/state/llama_index
+      - ./src:/app/src:ro
+      - ./scripts:/app/scripts:ro
+
+  simandoc-web:
+    depends_on: !reset []
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+      LLAMA_INDEX_CACHE_DIR: /state/llama_index
+    volumes:
+      - maintidoc-state:/state
+      - ${MAINTIDOC_HF_CACHE:-~/.cache/huggingface}:/state/huggingface
+      - ${MAINTIDOC_LLAMA_INDEX_CACHE:-${LOCALAPPDATA}/llama_index/llama_index/Cache}:/state/llama_index
+      - ./src:/app/src:ro
+      - ./scripts:/app/scripts:ro
+      - ./web/dist:/app/web/dist:ro
+
+  telegram-bot:
+    profiles: !reset []
+    depends_on: !reset []
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+      LLAMA_INDEX_CACHE_DIR: /state/llama_index
+    volumes:
+      - maintidoc-state:/state
+      - ${MAINTIDOC_HF_CACHE:-~/.cache/huggingface}:/state/huggingface
+      - ${MAINTIDOC_LLAMA_INDEX_CACHE:-${LOCALAPPDATA}/llama_index/llama_index/Cache}:/state/llama_index
+      - ./src:/app/src:ro
+      - ./scripts:/app/scripts:ro
+
+  whatsapp-bot:
+    profiles: !reset []
+    depends_on: !reset []
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+      LLAMA_INDEX_CACHE_DIR: /state/llama_index
+      WHATSAPP_BRIDGE_URL: http://whatsapp-bridge:3000
+    volumes:
+      - maintidoc-state:/state
+      - ${MAINTIDOC_HF_CACHE:-~/.cache/huggingface}:/state/huggingface
+      - ${MAINTIDOC_LLAMA_INDEX_CACHE:-${LOCALAPPDATA}/llama_index/llama_index/Cache}:/state/llama_index
+      - ./src:/app/src:ro
+      - ./scripts:/app/scripts:ro
+
+  whatsapp-bridge:
+    profiles: !reset []
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    volumes:
+      - whatsapp-auth:/auth
+      - ./scripts/whatsapp_bridge/index.mjs:/bridge/index.mjs:ro
+
+  web-tunnel:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    depends_on:
+      simandoc-web:
+        condition: service_healthy
+    command: ["tunnel", "--no-autoupdate", "--url", "http://simandoc-web:8000"]

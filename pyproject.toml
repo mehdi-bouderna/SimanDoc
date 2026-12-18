@@ -1,0 +1,29 @@
+[project]
+name = "maintidoc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "elmahdi-bouderna", email = "bouderna.el_.fst@uhp.ac.ma" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=1.2.22",
+    "llama-index-core>=0.14.25",
+    "llama-index-embeddings-huggingface>=0.8.0",
+    "llama-index-vector-stores-qdrant>=0.10.4",
+    "mcp>=2.3.0",
+    "ollama>=0.6.3",
+    "pydantic>=2.14.3",
+    "pymupdf>=1.28.2",
+    "qdrant-client>=1.20.0",
+    "sentence-transformers>=6.2.0",
+    "streamlit>=1.68,<2",
+]
+
+[project.scripts]
+maintidoc = "maintidoc:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"

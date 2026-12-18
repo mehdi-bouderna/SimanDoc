@@ -1,0 +1,193 @@
+services:
+  ollama:
+    image: ollama/ollama:${OLLAMA_VERSION:-0.40.18}
+    restart: unless-stopped
+    volumes:
+      - ollama-models:/root/.ollama
+      - ./models:/models:ro
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  maintidoc:
+    image: maintidoc-maintidoc:latest
+    build: .
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${MAINTIDOC_PORT:-8501}:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://ollama:11434
+      MAINTIDOC_USERS_FILE: /state/users.json
+      MAINTIDOC_DB: /state/maintenance_mcp.sqlite3
+      MAINTIDOC_STORAGE_KEY_FILE: /run/secrets/storage_key
+      MAINTIDOC_RETENTION_DAYS: "${MAINTIDOC_RETENTION_DAYS:-30}"
+      WHATSAPP_BRIDGE_URL: http://whatsapp-bridge:3000
+    secrets:
+      - storage_key
+    volumes:
+      - maintidoc-state:/state
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/opt/maintidoc-venv/bin/python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3).close()",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  simandoc-web:
+    image: maintidoc-maintidoc:latest
+    build: .
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${SIMANDOC_WEB_PORT:-8000}:8000"
+    command: ["/opt/maintidoc-venv/bin/python", "-u", "scripts/web_api.py"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://ollama:11434
+      MAINTIDOC_USERS_FILE: /state/users.json
+      MAINTIDOC_DB: /state/maintenance_mcp.sqlite3
+      MAINTIDOC_STORAGE_KEY_FILE: /run/secrets/storage_key
+      MAINTIDOC_RETENTION_DAYS: "${MAINTIDOC_RETENTION_DAYS:-30}"
+    secrets:
+      - storage_key
+    volumes:
+      - maintidoc-state:/state
+      - ./web/dist:/app/web/dist:ro
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/opt/maintidoc-venv/bin/python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  telegram-bot:
+    image: maintidoc-maintidoc:latest
+    build: .
+    profiles: ["telegram"]
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    command: ["/opt/maintidoc-venv/bin/python", "-u", "scripts/telegram_bot.py"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://ollama:11434
+      MAINTIDOC_USERS_FILE: /state/users.json
+      MAINTIDOC_DB: /state/maintenance_mcp.sqlite3
+      MAINTIDOC_STORAGE_KEY_FILE: /run/secrets/storage_key
+      MAINTIDOC_RETENTION_DAYS: "${MAINTIDOC_RETENTION_DAYS:-30}"
+      WHATSAPP_BRIDGE_URL: http://whatsapp-bridge:3000
+    secrets:
+      - storage_key
+    volumes:
+      - maintidoc-state:/state
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  whatsapp-bot:
+    image: maintidoc-maintidoc:latest
+    build: .
+    profiles: ["whatsapp"]
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WHATSAPP_PORT:-8001}:8001"
+    command: ["/opt/maintidoc-venv/bin/python", "-u", "scripts/whatsapp_bot.py"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_OLLAMA_URL: http://ollama:11434
+      MAINTIDOC_USERS_FILE: /state/users.json
+      MAINTIDOC_DB: /state/maintenance_mcp.sqlite3
+      MAINTIDOC_STORAGE_KEY_FILE: /run/secrets/storage_key
+      MAINTIDOC_RETENTION_DAYS: "${MAINTIDOC_RETENTION_DAYS:-30}"
+      WHATSAPP_BRIDGE_URL: http://whatsapp-bridge:3000
+    secrets:
+      - storage_key
+    volumes:
+      - maintidoc-state:/state
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "/opt/maintidoc-venv/bin/python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=3).close()",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  whatsapp-bridge:
+    image: maintidoc-whatsapp-bridge:latest
+    build: ./scripts/whatsapp_bridge
+    profiles: ["whatsapp"]
+    restart: unless-stopped
+    depends_on:
+      whatsapp-bot:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WHATSAPP_QR_PORT:-8002}:3000"
+    environment:
+      BOT_INBOUND_URL: http://whatsapp-bot:8001/bridge/inbound
+      WA_AUTH_DIR: /auth
+    volumes:
+      - whatsapp-auth:/auth
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  ollama-models:
+  maintidoc-state:
+  whatsapp-auth:
+
+secrets:
+  storage_key:
+    file: ./local-secrets/storage.key

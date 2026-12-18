@@ -1,0 +1,361 @@
+[
+  {
+    "id": "text-extra-01",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle plage de température de fonctionnement en degrés Celsius est indiquée pour le Smart-UPS SMTL 2200/3000 ?",
+    "evidence_id": "APC_Smart_UPS_p008_text",
+    "quote": "En fonctionnement De 0 à 40 °C",
+    "reference_answer": "De 0 à 40 °C.",
+    "facts": [
+      [
+        "0 à 40",
+        "0–40",
+        "0 et 40"
+      ],
+      [
+        "°C",
+        "Celsius"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-02",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Au-delà de quelle durée de stockage la fiche du Smart-UPS SMTL indique-t-elle que ses batteries nécessitent une recharge ?",
+    "evidence_id": "APC_Smart_UPS_p008_text",
+    "quote": "Les batteries doivent être rechargées lorsque la durée de stockage dépasse 12 mois.",
+    "reference_answer": "12 mois.",
+    "facts": [
+      [
+        "12 mois",
+        "un an"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-03",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle classe de surtension figure dans les caractéristiques électriques de l’APC Smart-UPS SMTL ?",
+    "evidence_id": "APC_Smart_UPS_p009_text",
+    "quote": "Catégorie de surtension II",
+    "reference_answer": "Catégorie II.",
+    "facts": [
+      [
+        "II",
+        "2"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-04",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Sur le Smart-UPS SMTL, quels types de connecteurs de sortie et quelles quantités figurent dans les caractéristiques électriques ?",
+    "evidence_id": "APC_Smart_UPS_p009_text",
+    "quote": "8x IEC 320 C13 et 1x IEC 320 C19",
+    "reference_answer": "8 connecteurs IEC 320 C13 et 1 connecteur IEC 320 C19.",
+    "facts": [
+      [
+        "8 connecteurs",
+        "8 x",
+        "8x",
+        "8 prises",
+        "huit"
+      ],
+      [
+        "C13"
+      ],
+      [
+        "1 connecteur",
+        "1 x",
+        "1x",
+        "1 prise",
+        "une"
+      ],
+      [
+        "C19"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-05",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "De quelle couleur la légende de la vue de face indique-t-elle les deux connecteurs de batterie interne du Smart-UPS SMTL ?",
+    "evidence_id": "APC_Smart_UPS_p010_text",
+    "quote": "Connecteur de batterie interne - Couleur noire Connecteur de batterie interne - Couleur rouge",
+    "reference_answer": "Un connecteur noir et un connecteur rouge.",
+    "facts": [
+      [
+        "noir",
+        "noire"
+      ],
+      [
+        "rouge"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-06",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Dans l’historique des modifications du SINAMICS G120, quel Power Module de la famille PM240 est annoncé en version IP20 ?",
+    "evidence_id": "SINAMICS_G120_CU240_p005_text",
+    "quote": "Power Module PM240-2 avec degré de protection IP20",
+    "reference_answer": "PM240-2.",
+    "facts": [
+      [
+        "PM240-2",
+        "PM240 2"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-07",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quelle version du firmware est citée dans l’historique du SINAMICS G120 pour les nouvelles fonctions liées à l’interface PROFINET ?",
+    "evidence_id": "SINAMICS_G120_CU240_p005_text",
+    "quote": "Nouvelles fonctions du firmware V4.5 au chapitre Interface PROFINET",
+    "reference_answer": "V4.5.",
+    "facts": [
+      [
+        "V4.5",
+        "4.5",
+        "V 4.5"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-08",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quels trois groupes professionnels sont les principaux destinataires des instructions de service du SINAMICS G120 ?",
+    "evidence_id": "SINAMICS_G120_CU240_p013_text",
+    "quote": "Les instructions de service s'adressent essentiellement aux monteurs, au personnel de mise en service et aux opérateurs machine.",
+    "reference_answer": "Les monteurs, le personnel de mise en service et les opérateurs machine.",
+    "facts": [
+      [
+        "monteurs",
+        "installateurs"
+      ],
+      [
+        "mise en service"
+      ],
+      [
+        "opérateurs machine",
+        "opérateurs de machines",
+        "opérateurs"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-09",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quel type de chimie de batterie est indiqué sur la couverture du manuel du Smart-UPS SMTL 2200/3000 ?",
+    "evidence_id": "APC_Smart_UPS_p001_text",
+    "quote": "avec des batteries au Lithium-ion",
+    "reference_answer": "Lithium-ion.",
+    "facts": [
+      [
+        "lithium-ion",
+        "li-ion"
+      ]
+    ]
+  },
+  {
+    "id": "text-extra-10",
+    "category": "text",
+    "role": "electromechanical",
+    "question": "Quel schéma de distribution électrique est indiqué comme applicable à l’APC Smart-UPS SMTL ?",
+    "evidence_id": "APC_Smart_UPS_p009_text",
+    "quote": "Système d'alimentation TN",
+    "reference_answer": "Le système d’alimentation TN.",
+    "facts": [
+      [
+        "TN"
+      ]
+    ]
+  },
+  {
+    "id": "image-31",
+    "category": "image",
+    "role": "automation",
+    "question": "Quel type de sorties est imprimé au-dessus du bornier inférieur du module SM 1226 sur cette figure ?",
+    "image_id": "SIMATIC_S7_1200F_p025_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p025_fig01_ocr",
+    "quote": "24VDC OUTPUTS - PM",
+    "reference_answer": "24VDC OUTPUTS - PM",
+    "facts": [
+      [
+        "24VDC",
+        "24 VDC",
+        "24 V CC"
+      ],
+      [
+        "outputs",
+        "sorties"
+      ],
+      [
+        "PM"
+      ]
+    ]
+  },
+  {
+    "id": "image-32",
+    "category": "image",
+    "role": "automation",
+    "question": "Quel type de sorties est indiqué au-dessus du bornier inférieur sur cette vue du module ?",
+    "image_id": "SIMATIC_S7_1200F_p026_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p026_fig01_ocr",
+    "quote": "RELAY OUTPUTS",
+    "reference_answer": "RELAY OUTPUTS",
+    "facts": [
+      [
+        "relay outputs",
+        "sorties relais",
+        "sorties à relais"
+      ]
+    ]
+  },
+  {
+    "id": "image-33",
+    "category": "image",
+    "role": "automation",
+    "question": "Sur la capture du rack PLC_1, quel onglet à droite de « Network view » est actif ?",
+    "image_id": "SIMATIC_S7_1200F_p035_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p035_fig01_ocr",
+    "quote": "Device view",
+    "reference_answer": "Device view",
+    "facts": [
+      [
+        "Device view",
+        "Vue des appareils",
+        "Vue de l’appareil"
+      ]
+    ]
+  },
+  {
+    "id": "image-34",
+    "category": "image",
+    "role": "automation",
+    "question": "Sur cette capture TIA Portal, quel est le titre de la grille qui répertorie les modules et leurs emplacements ?",
+    "image_id": "SIMATIC_S7_1200F_p038_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p038_fig01_ocr",
+    "quote": "Device overview",
+    "reference_answer": "Device overview",
+    "facts": [
+      [
+        "Device overview",
+        "Vue d'ensemble des appareils",
+        "Vue d'ensemble de l'appareil"
+      ]
+    ]
+  },
+  {
+    "id": "image-35",
+    "category": "image",
+    "role": "automation",
+    "question": "Sur la capture de Channel 0, quelle durée figure dans le champ de temps de relecture maximal, au-dessus du champ de test à l'enclenchement ?",
+    "image_id": "SIMATIC_S7_1200F_p049_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p049_fig01_ocr",
+    "quote": "Max readbacktime: [2.0 ms",
+    "reference_answer": "2,0 ms",
+    "facts": [
+      [
+        "2,0 ms",
+        "2.0 ms",
+        "2 ms"
+      ]
+    ]
+  },
+  {
+    "id": "image-36",
+    "category": "image",
+    "role": "automation",
+    "question": "Quel dossier de l'arborescence apparaît immédiatement sous « Safety Administration » et contient les blocs du programme ?",
+    "image_id": "SIMATIC_S7_1200F_p053_fig01",
+    "evidence_id": "SIMATIC_S7_1200F_p053_fig01_ocr",
+    "quote": "Program blocks",
+    "reference_answer": "Program blocks",
+    "facts": [
+      [
+        "Program blocks",
+        "Blocs de programme"
+      ]
+    ]
+  },
+  {
+    "id": "image-37",
+    "category": "image",
+    "role": "automation",
+    "question": "Dans l'en-tête orange de cette vue des appareils, quel identifiant PLC précède le modèle CPU 1516-3 PN/DP ?",
+    "image_id": "SIMATIC_S7_Diagnostic_p024_fig01",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p024_fig01_ocr",
+    "quote": "PLC_3 [CPU 1516-3 PN/DP]",
+    "reference_answer": "PLC_3",
+    "facts": [
+      [
+        "PLC_3",
+        "PLC 3",
+        "PLC-3"
+      ]
+    ]
+  },
+  {
+    "id": "image-38",
+    "category": "image",
+    "role": "automation",
+    "question": "Dans le tampon de diagnostic affiché, le premier événement visible correspond-il à une mise sous tension ou hors tension ?",
+    "image_id": "SIMATIC_S7_Diagnostic_p025_fig01",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p025_fig01_ocr",
+    "quote": "Mise hors tension",
+    "reference_answer": "Mise hors tension",
+    "facts": [
+      [
+        "mise hors tension",
+        "arrêt de l'alimentation"
+      ]
+    ]
+  },
+  {
+    "id": "image-39",
+    "category": "image",
+    "role": "electromechanical",
+    "question": "Dans la boîte « Se connecter via », quelle interface est affichée sous l'option DEVICE sélectionnée ?",
+    "image_id": "SINAMICS_G120_CU240_p073_fig03",
+    "evidence_id": "SINAMICS_G120_CU240_p073_fig03_ocr",
+    "quote": "S7USB",
+    "reference_answer": "S7USB",
+    "facts": [
+      [
+        "S7USB",
+        "S7 USB"
+      ]
+    ]
+  },
+  {
+    "id": "image-40",
+    "category": "image",
+    "role": "electromechanical",
+    "question": "Quel mode de connexion est indiqué après « Abonnés joignables » dans la barre de titre de STARTER ?",
+    "image_id": "SINAMICS_G120_CU240_p073_fig04",
+    "evidence_id": "SINAMICS_G120_CU240_p073_fig04_ocr",
+    "quote": "PC COM-Port (USS)",
+    "reference_answer": "PC COM-Port (USS)",
+    "facts": [
+      [
+        "PC COM-Port",
+        "PC COM Port",
+        "port COM"
+      ],
+      [
+        "USS"
+      ]
+    ]
+  }
+]

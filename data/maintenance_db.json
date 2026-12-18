@@ -1,0 +1,37 @@
+{
+  "history": [
+    {
+      "ticket_id": "INC-104",
+      "equipment_id": "APC-UPS-01",
+      "date": "2026-09-18",
+      "note": "Batterie faible - recharge effectuée"
+    },
+    {
+      "ticket_id": "INC-117",
+      "equipment_id": "SIMATIC-S7-02",
+      "date": "2026-10-02",
+      "note": "Erreur paramétrage voie analogique"
+    },
+    {
+      "ticket_id": "INC-125",
+      "equipment_id": "SINAMICS-G120-01",
+      "date": "2026-10-20",
+      "note": "Surtension bus DC lors de l'arrêt"
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "TKT-201",
+      "equipment_id": "SIMATIC-S7-02",
+      "title": "Vérifier câblage module AI",
+      "status": "open"
+    },
+    {
+      "ticket_id": "TKT-202",
+      "equipment_id": "APC-UPS-01",
+      "title": "Défaut batterie APC-UPS-01",
+      "description": "Source: APC_Smart_UPS p.30",
+      "status": "open"
+    }
+  ]
+}

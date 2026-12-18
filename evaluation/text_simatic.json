@@ -1,0 +1,202 @@
+[
+  {
+    "id": "text-sim-01",
+    "category": "text",
+    "role": "automation",
+    "question": "Quels sont le numéro et l'année d'édition de la norme citée par le manuel de sécurité fonctionnelle S7-1200 pour les niveaux SIL 1 à SIL 3 de SIMATIC Safety ?",
+    "evidence_id": "SIMATIC_S7_1200F_p013_text",
+    "quote": "catégorie de sécurité (Niveau d'intégrité de sécurité) SIL 1 à SIL 3 conformément à la norme IEC 61508:2010",
+    "reference_answer": "IEC 61508:2010.",
+    "facts": [["61508"], ["2010"]]
+  },
+  {
+    "id": "text-sim-02",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans l'exemple de mise en route du S7-1200 de sécurité, quel bloc d'un groupe d'exécution F est prioritaire par rapport aux OB standard ?",
+    "evidence_id": "SIMATIC_S7_1200F_p053_text",
+    "quote": "Le bloc de sécurité principal est un FB-F (avec un bloc de données d'instance) qui est appelé à partir du \"Bloc d'organisation de sécurité\" (F-OB) (OB d'alarme cyclique) attribué à chaque groupe d'exécution. Le F-OB est prioritaire par rapport aux autres OB standard.",
+    "reference_answer": "Le F-OB, c'est-à-dire le bloc d'organisation de sécurité.",
+    "facts": [["F-OB", "F‑OB", "OB-F", "OB F", "OB de sécurité", "bloc d'organisation de sécurité", "bloc d’organisation de sécurité"]]
+  },
+  {
+    "id": "text-sim-03",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans le chapitre sur les applications des modules de sécurité du S7-1200, quels deux types d'équipements présentent généralement une probabilité de défaillance dangereuse supérieure à celle du système API ?",
+    "evidence_id": "SIMATIC_S7_1200F_p070_text",
+    "quote": "La probabilité de défaillances dangereuses des capteurs et actionneurs sera généralement bien plus grande que la PFH/PFD du système API.",
+    "reference_answer": "Les capteurs et les actionneurs.",
+    "facts": [["capteur", "capteurs"], ["actionneur", "actionneurs"]]
+  },
+  {
+    "id": "text-sim-04",
+    "category": "text",
+    "role": "automation",
+    "question": "Quelles sont les deux tensions continues fournies par la CPU de sécurité S7-1200 que le manuel retient pour le bilan de consommation ?",
+    "evidence_id": "SIMATIC_S7_1200F_p098_text",
+    "quote": "Limites de puissance pour les tensions 5 V CC et 24 V CC fournies à partir d'une CPU de sécurité.",
+    "reference_answer": "5 V CC et 24 V CC.",
+    "facts": [["5 V", "5V", "5 volts"], ["24 V", "24V", "24 volts"]]
+  },
+  {
+    "id": "text-sim-05",
+    "category": "text",
+    "role": "automation",
+    "question": "Quelles sont les deux sortes d'informations véhiculées par les octets supplémentaires d'un module d'entrées-sorties de sécurité S7-1200 ?",
+    "evidence_id": "SIMATIC_S7_1200F_p112_text",
+    "quote": "Les octets supplémentaires transportent des informations de statut de sécurité et d'intégrité des données.",
+    "reference_answer": "Des informations sur le statut de sécurité et sur l'intégrité des données.",
+    "facts": [["statut de sécurité", "état de sécurité", "état lié à la sécurité", "état relatif à la sécurité"], ["intégrité des données", "intégrité de données", "intégrité des informations"]]
+  },
+  {
+    "id": "text-sim-06",
+    "category": "text",
+    "role": "automation",
+    "question": "Quand un défaut concerne un module d'entrées-sorties de sécurité S7-1200 dans son ensemble, sur quels canaux porte la passivation ?",
+    "evidence_id": "SIMATIC_S7_1200F_p122_text",
+    "quote": "Les défaillances pouvant affecter l'intégralité du module se traduisent par une passivation de tous les canaux.",
+    "reference_answer": "Tous les canaux du module sont passivés.",
+    "facts": [["tous les canaux", "ensemble des canaux", "totalité des canaux", "chaque canal", "toutes les voies", "chaque voie"]]
+  },
+  {
+    "id": "text-sim-07",
+    "category": "text",
+    "role": "automation",
+    "question": "Combien de blocs au maximum une CPU de sécurité 1212FC prend-elle en charge en comptant ensemble les OB, FB, FC et DB ?",
+    "evidence_id": "SIMATIC_S7_1200F_p161_text",
+    "quote": "Tableau A- 11 Blocs, temporisations et compteurs pris en charge par la CPU 1212FC Elément Description Blocs Type OB, FB, FC, DB Taille 50 Ko Quantité Jusqu'à 1024 blocs au total (OB + FB + FC + DB)",
+    "reference_answer": "1 024 blocs au total.",
+    "facts": [["1024", "1 024", "1 024", "1 024"]]
+  },
+  {
+    "id": "text-sim-08",
+    "category": "text",
+    "role": "automation",
+    "question": "Quelle est la référence de commande du module de sorties de sécurité SM 1226 F-DQ à deux relais de la gamme S7-1200 ?",
+    "evidence_id": "SIMATIC_S7_1200F_p213_text",
+    "quote": "SM 1226 F-DQ 2 x Relay 6ES7226-6RA32-0XB0",
+    "reference_answer": "6ES7226-6RA32-0XB0.",
+    "facts": [["6ES7226-6RA32-0XB0"]]
+  },
+  {
+    "id": "text-sim-09",
+    "category": "text",
+    "role": "automation",
+    "question": "À quelle situation correspond le temps de réaction maximal noté TWCDT_i pour le module de sécurité SM 1226 F-DI ?",
+    "evidence_id": "SIMATIC_S7_1200F_p217_text",
+    "quote": "TWCDT_i Temps de réaction maximum en l'absence d'une erreur",
+    "reference_answer": "Au fonctionnement du module sans erreur.",
+    "facts": [["sans erreur", "sans défaut", "absence d'erreur", "absence d’erreur", "absence d'une erreur", "absence d’une erreur", "absence de défaut", "fonctionnement normal"]]
+  },
+  {
+    "id": "text-sim-10",
+    "category": "text",
+    "role": "automation",
+    "question": "Selon le glossaire du S7-1200, de quels deux aspects d'un message PROFIsafe la signature CRC permet-elle de vérifier l'intégrité ?",
+    "evidence_id": "SIMATIC_S7_1200F_p226_text",
+    "quote": "La signature de contrôle de redondance cyclique (CRC) est un contrôle de redondance cyclique qui confirme l'intégrité du contenu et de la séquence du message PROFIsafe.",
+    "reference_answer": "Du contenu et de la séquence du message.",
+    "facts": [["contenu"], ["séquence", "sequence", "ordre"]]
+  },
+  {
+    "id": "text-sim-11",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans les conventions de la description fonctionnelle « Diagnostic » du S7-1500, quelle est la première version comprise dans l'appellation « STEP 7 » ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p008_text",
+    "quote": "STEP 7 : dans la présente documentation, nous utilisons \"STEP 7\" comme synonyme de \" STEP 7 à partir de la version V12 (TIA Portal)\" et des versions suivantes pour désigner le logiciel de configuration et de programmation.",
+    "reference_answer": "La version V12 (TIA Portal).",
+    "facts": [["V12", "version 12", "V 12"]]
+  },
+  {
+    "id": "text-sim-12",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans quelle partie de la CPU S7-1500 est intégré le diagnostic système, qui reste disponible même à l'état STOP ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p018_text",
+    "quote": "Le diagnostic système est intégré dans le firmware de la CPU et fonctionne indépendamment du programme utilisateur cyclique. Il est donc disponible également lorsque la CPU est à l'état de fonctionnement STOP.",
+    "reference_answer": "Dans le firmware de la CPU.",
+    "facts": [["firmware", "microprogramme", "micrologiciel", "logiciel embarqué"]]
+  },
+  {
+    "id": "text-sim-13",
+    "category": "text",
+    "role": "automation",
+    "question": "Sur l'écran de la CPU SIMATIC S7-1500, quel est le libellé de l'option d'actualisation automatique des informations de diagnostic ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p020_text",
+    "quote": "Vous paramétrez l'actualisation automatique des informations de diagnostic sous : \"Affichage\" > \"DiagnosticRefresh\".",
+    "reference_answer": "DiagnosticRefresh.",
+    "facts": [["DiagnosticRefresh"]]
+  },
+  {
+    "id": "text-sim-14",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans quel type de mémoire le contenu du tampon de diagnostic d'une CPU S7-1500 est-il conservé en cas d'effacement général de la CPU ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p045_text",
+    "quote": "En cas d'effacement général de la CPU, le contenu du tampon de diagnostic est conservé dans la mémoire rémanente.",
+    "reference_answer": "Dans la mémoire rémanente.",
+    "facts": [["rémanente", "remanente", "rémanence", "non volatile", "non-volatile"]]
+  },
+  {
+    "id": "text-sim-15",
+    "category": "text",
+    "role": "automation",
+    "question": "Quel est le nom de la vue qui s'affiche en premier dans le diagnostic système de WinCC Runtime pour un S7-1500 ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p065_text",
+    "quote": "La vue \"Vue d'ensemble du diagnostic\" est la vue initiale de l'affichage du diagnostic du système dans WinCC Runtime.",
+    "reference_answer": "Vue d'ensemble du diagnostic.",
+    "facts": [["Vue d'ensemble du diagnostic", "Vue d’ensemble du diagnostic"]]
+  },
+  {
+    "id": "text-sim-16",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans STEP 7, quelle instruction de diagnostic système renvoie l'état de tous les modules d'un même périphérique plutôt que celui des périphériques du réseau IO ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p079_text",
+    "quote": "DeviceStates • émet l'état de tous les périphériques d'un réseau IO ModuleStates • émet l'état de tous les modules d'un périphérique",
+    "reference_answer": "ModuleStates.",
+    "facts": [["ModuleStates"]]
+  },
+  {
+    "id": "text-sim-17",
+    "category": "text",
+    "role": "automation",
+    "question": "Dans l'exemple d'un module d'entrées TOR du manuel de diagnostic SIMATIC, quel statut a la donnée utile si le bit d'état de la valeur de sa voie est à 0 ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p082_text",
+    "quote": "Tableau 6-2 Exemple d'évaluation de données utiles en cas de rupture de câble sur un module d'entrées TOR Bit dans les données utiles Bit dans l'état de la valeur Valeur dans les données utiles Voie défectueuse 0 logique 0 Invalide Voie non défectueuse 0 logique (valeur réelle) 1 Valide",
+    "reference_answer": "La donnée utile est invalide.",
+    "facts": [["invalide", "non valide", "pas valide", "non valable", "pas valable"]]
+  },
+  {
+    "id": "text-sim-18",
+    "category": "text",
+    "role": "automation",
+    "question": "Que peut-on dire de l'horodatage d'une même alarme de programme sur plusieurs appareils IHM dont les horloges ne sont pas synchronisées, d'après le manuel de diagnostic du S7-1500 ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p084_text",
+    "quote": "Horodatage identique des alarmes sur plusieurs appareils IHM sans synchronisation d'horloge",
+    "reference_answer": "L'alarme porte le même horodatage sur les différents appareils IHM.",
+    "facts": [["même horodatage", "mêmes horodatages", "horodatage identique", "horodatages identiques", "horodatage est identique", "horodatage reste identique", "même date et heure", "même heure"]]
+  },
+  {
+    "id": "text-sim-19",
+    "category": "text",
+    "role": "automation",
+    "question": "À l'état RUN-Redundant d'un S7-1500R/H, de quelle CPU proviennent les valeurs de temps de cycle et de mémoire affichées dans la carte « Outils en ligne » ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p113_text",
+    "quote": "À l'état système RUN-Redundant, les palettes \"Temps de cycle\" et \"Mémoire\" affichent les valeurs actuelles de la CPU principale.",
+    "reference_answer": "De la CPU principale.",
+    "facts": [["CPU principale", "CPU primaire", "CPU maître", "automate principal", "la principale"]]
+  },
+  {
+    "id": "text-sim-20",
+    "category": "text",
+    "role": "automation",
+    "question": "Entre quels éléments un module de périphérie décentralisée sert-il d'interface, selon le glossaire de la description fonctionnelle « Diagnostic » du S7-1500 ?",
+    "evidence_id": "SIMATIC_S7_Diagnostic_p132_text",
+    "quote": "Module de périphérie Appareil de la périphérie décentralisée, utilisé comme interface entre l'automate et le processus.",
+    "reference_answer": "Entre l'automate et le processus.",
+    "facts": [["automate", "API", "CPU", "contrôleur", "controleur"], ["processus", "procédé", "procede", "process industriel"]]
+  }
+]

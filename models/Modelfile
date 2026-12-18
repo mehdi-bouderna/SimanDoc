@@ -1,0 +1,4 @@
+FROM ./MaintiDoc-Qwen35-2B-Q4_K_M.gguf
+PARAMETER temperature 0.1
+PARAMETER num_ctx 4096
+PARAMETER num_predict 512
