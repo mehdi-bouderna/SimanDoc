@@ -17,6 +17,25 @@ uv run streamlit run .\scripts\app_streamlit.py --server.address 127.0.0.1 --bro
 
 Si Ollama n’est pas déjà démarré, lancez `ollama serve` dans un autre terminal. `prepare_models.py` télécharge BGE-M3, CLIP et le reranker multilingue préentraîné. Le changement de reranker ne nécessite pas de recalculer les vecteurs Qdrant. La démo utilise **Qwen local (Ollama)** par défaut.
 
+Pour configurer les intégrations optionnelles (Groq, Azure OpenAI, Gemini, Telegram, WhatsApp, voix, LangSmith), copiez le modèle `.env.example` vers `.env` :
+
+```powershell
+Copy-Item .env.example .env
+```
+
+### Modèle fine-tuné local (`MaintiDoc-Qwen35-2B-Q4_K_M.gguf`)
+
+Le fichier de poids quantifié `models/MaintiDoc-Qwen35-2B-Q4_K_M.gguf` (~1,3 Go) dépasse la limite de 100 Mo de GitHub et n’est donc pas versionné dans ce dépôt. Pour l’utiliser localement avec `models/Modelfile` :
+
+1. Téléchargez `MaintiDoc-Qwen35-2B-Q4_K_M.gguf` (par exemple depuis votre dépôt Hugging Face une fois publié) dans le dossier `models/`.
+2. Importez-le dans Ollama :
+
+```powershell
+ollama create maintidoc-qwen:2b -f .\models\Modelfile
+```
+
+*(Pour publier les poids sur Hugging Face depuis cette machine : `hf auth login`, puis `hf upload <votre-user>/SimanDoc-Qwen35-2B-GGUF models/MaintiDoc-Qwen35-2B-Q4_K_M.gguf`.)*
+
 Si les comptes de démonstration n’existent pas encore, créez-les avant de vous connecter :
 
 ```powershell
