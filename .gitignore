@@ -13,7 +13,6 @@ wheels/
 /tmp/
 /data/maintenance_mcp.sqlite3*
 /data/indices/
-/data/processed/
 /data/qdrant_db/
 /data/manuals.rar
 /.streamlit/secrets.toml
