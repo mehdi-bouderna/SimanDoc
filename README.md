@@ -25,16 +25,19 @@ Copy-Item .env.example .env
 
 ### Modèle fine-tuné local (`MaintiDoc-Qwen35-2B-Q4_K_M.gguf`)
 
-Le fichier de poids quantifié `models/MaintiDoc-Qwen35-2B-Q4_K_M.gguf` (~1,3 Go) dépasse la limite de 100 Mo de GitHub et n’est donc pas versionné dans ce dépôt. Pour l’utiliser localement avec `models/Modelfile` :
+Le fichier de poids quantifié `models/MaintiDoc-Qwen35-2B-Q4_K_M.gguf` (~1,32 Go) est hébergé sur Hugging Face : **[mehdibd08/SimanDoc-Qwen35-2B-GGUF](https://huggingface.co/mehdibd08/SimanDoc-Qwen35-2B-GGUF)**. Pour l’utiliser localement avec `models/Modelfile` :
 
-1. Téléchargez `MaintiDoc-Qwen35-2B-Q4_K_M.gguf` (par exemple depuis votre dépôt Hugging Face une fois publié) dans le dossier `models/`.
+1. Téléchargez `MaintiDoc-Qwen35-2B-Q4_K_M.gguf` dans le dossier `models/` :
+
+```powershell
+hf download mehdibd08/SimanDoc-Qwen35-2B-GGUF MaintiDoc-Qwen35-2B-Q4_K_M.gguf --local-dir .\models
+```
+
 2. Importez-le dans Ollama :
 
 ```powershell
 ollama create maintidoc-qwen:2b -f .\models\Modelfile
 ```
-
-*(Pour publier les poids sur Hugging Face depuis cette machine : `hf auth login`, puis `hf upload <votre-user>/SimanDoc-Qwen35-2B-GGUF models/MaintiDoc-Qwen35-2B-Q4_K_M.gguf`.)*
 
 Si les comptes de démonstration n’existent pas encore, créez-les avant de vous connecter :
 
